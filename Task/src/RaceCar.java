@@ -8,5 +8,13 @@ abstract class RaceCar {
         this.team = team;
         this.baseSpeed = baseSpeed;
     }
+
+    // Abstract method to display details
+    public abstract void displayDetails();
+
+    // Concrete method to compute lap time based on track length
+    public double computeLapTime(double trackLengthKm) {
+        return trackLengthKm / baseSpeed * 60; // returns time in minutes
+    }
 }
 
