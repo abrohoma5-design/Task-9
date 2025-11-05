@@ -6,6 +6,13 @@ class RallyCar extends RaceCar {
         this.terrainType = terrainType;
     }
 
-  
+    @Override
+    public void displayDetails() {
+        System.out.println("Rally Car:");
+        System.out.println("Model: " + model);
+        System.out.println("Team: " + team);
+        System.out.println("Base Speed: " + baseSpeed + " km/h");
+        System.out.println("Terrain Type: " + terrainType);
+    }
 }
 
