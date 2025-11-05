@@ -6,6 +6,10 @@ class RallyCar extends RaceCar {
         this.terrainType = terrainType;
     }
 
+    public String getTerrainType() {
+        return terrainType;
+    }
+
     @Override
     public void displayDetails() {
         System.out.println("Rally Car:");
