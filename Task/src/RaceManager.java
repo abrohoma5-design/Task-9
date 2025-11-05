@@ -7,7 +7,11 @@ public class RaceManager {
 
         double trackLength = 5.0; // in kilometers
 
-
+        for (RaceCar car : cars) {
+            car.displayDetails();
+            double lapTime = car.computeLapTime(trackLength);
+            System.out.printf("Estimated Lap Time for %.1f km: %.2f minutes\n\n", trackLength, lapTime);
+        }
     }
 }
 
